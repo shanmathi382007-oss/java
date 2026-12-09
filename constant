@@ -1,0 +1,7 @@
+public class constant {
+    public static void main(String[] args){
+        final double PI = 3.14;
+        final int RADIUS = 5;
+        double area = PI * RADIUS * RADIUS;
+        System.out.println(area);
+
